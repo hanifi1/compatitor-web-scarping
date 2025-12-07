@@ -1,0 +1,232 @@
+Navigating to https://www.lacoste.com/ca/fr/lacoste/homme/vetements/polos/coupe-classique/...
+Scrolling to load all products...
+Parsing page content...
+Found 32 products.
+DEBUG: First product tile HTML:
+<div class="js-select-promotion js-anim-enterview js-product-tile-main-link anim-from-v-end l-relative js-product-tile product-tile l-relative l-fill-height flex flex--col" data-pid="L1312-52-SKB" data-producttile="true" data-sku="199103990650">
+ <!-- Clickable underlay -->
+ <a class="js-product-tile-link product-tile-link l-overlay" href="https://www.lacoste.com/ca/fr/lacoste/homme/vetements/polos/L1312-52.html?color=SKB" tabindex="0" title="Voir la description complète">
+ </a>
+ <!-- Product Image Section -->
+ <div class="js-flip-transform js-product-tile-image-wrapper flex flex--col l-relative l-overflow-hidden">
+  <a class="js-product-tile-link l-relative no-user-select" href="https://www.lacoste.com/ca/fr/lacoste/homme/vetements/polos/L1312-52.html?color=SKB" tabindex="-1">
+   <!-- Main Product Image -->
+   <div class="js-infinite-slider-wrapper infinite-slider-wrapper l-overflow-hidden" data-infiniteslider="id-303" data-slides='{"images":"20.jpg;21.jpg;22.jpg;24.jpg","flatImage":"24.jpg"}'>
+    <!-- -->
+    <div class="l-ratio--4-5">
+    </div>
+    <div class="js-infinite-slider infinite-slider">
+     <!-- -->
+     <div class="js-infinite-slider-slide infinite-slider-slide l-overlay" style="">
+      <!-- -->
+      <picture class="js-img l-block img-fill-width l-overlay img-cover">
+       <!-- -->
+       <source media="(min-width:1920px)" srcset="https://imagena1.lacoste.com/dw/image/v2/AAUP_PRD/on/demandware.static/-/Sites-master/default/dw11970091/L1312_SKB_24.jpg?imwidth=460&amp;impolicy=pctp 1x, https://imagena1.lacoste.com/dw/image/v2/AAUP_PRD/on/demandware.static/-/Sites-master/default/dw11970091/L1312_SKB_24.jpg?imwidth=920&amp;impolicy=pctp 2x"/>
+       <!-- -->
+       <source media="(min-width:1501px)" srcset="https://imagena1.lacoste.com/dw/image/v2/AAUP_PRD/on/demandware.static/-/Sites-master/default/dw11970091/L1312_SKB_24.jpg?imwidth=360&amp;impolicy=pctp 1x, https://imagena1.lacoste.com/dw/image/v2/AAUP_PRD/on/demandware.static/-/Sites-master/default/dw11970091/L1312_SKB_24.jpg?imwidth=720&amp;impolicy=pctp 2x"/>
+       <!-- -->
+       <source media="(min-width:1191px)" srcset="https://imagena1.lacoste.com/dw/image/v2/AAUP_PRD/on/demandware.static/-/Sites-master/default/dw11970091/L1312_SKB_24.jpg?imwidth=280&amp;impolicy=pctp 1x, https://imagena1.lacoste.com/dw/image/v2/AAUP_PRD/on/demandware.static/-/Sites-master/default/dw11970091/L1312_SKB_24.jpg?imwidth=580&amp;impolicy=pctp 2x"/>
+       <!-- -->
+       <source media="(min-width:768px)" srcset="https://imagena1.lacoste.com/dw/image/v2/AAUP_PRD/on/demandware.static/-/Sites-master/default/dw11970091/L1312_SKB_24.jpg?imwidth=340&amp;impolicy=pctp 1x, https://imagena1.lacoste.com/dw/image/v2/AAUP_PRD/on/demandware.static/-/Sites-master/default/dw11970091/L1312_SKB_24.jpg?imwidth=680&amp;impolicy=pctp 2x"/>
+       <!-- -->
+       <source media="(min-width:375px)" srcset="https://imagena1.lacoste.com/dw/image/v2/AAUP_PRD/on/demandware.static/-/Sites-master/default/dw11970091/L1312_SKB_24.jpg?imwidth=160&amp;impolicy=pctp 1x, https://imagena1.lacoste.com/dw/image/v2/AAUP_PRD/on/demandware.static/-/Sites-master/default/dw11970091/L1312_SKB_24.jpg?imwidth=340&amp;impolicy=pctp 2x"/>
+       <!-- -->
+       <!-- -->
+       <img alt="" class="js-loading-skeleton js-img l-block img-fill-width l-overlay img-cover" draggable="true" height="auto" lazyload="lazy" src="https://imagena1.lacoste.com/dw/image/v2/AAUP_PRD/on/demandware.static/-/Sites-master/default/dw11970091/L1312_SKB_24.jpg?imwidth=140&amp;impolicy=pctp" width="auto"/>
+      </picture>
+      <!-- -->
+     </div>
+     <!-- -->
+     <!-- -->
+     <div class="js-infinite-slider-slide infinite-slider-slide l-overlay" style="">
+      <!-- -->
+      <picture class="js-img l-block img-fill-width l-overlay img-cover">
+       <!-- -->
+       <source media="(min-width:1920px)" srcset="https://imagena1.lacoste.com/dw/image/v2/AAUP_PRD/on/demandware.static/-/Sites-master/default/dw11970091/L1312_SKB_20.jpg?imwidth=460&amp;impolicy=pctp 1x, https://imagena1.lacoste.com/dw/image/v2/AAUP_PRD/on/demandware.static/-/Sites-master/default/dw11970091/L1312_SKB_20.jpg?imwidth=920&amp;impolicy=pctp 2x"/>
+       <!-- -->
+       <source media="(min-width:1501px)" srcset="https://imagena1.lacoste.com/dw/image/v2/AAUP_PRD/on/demandware.static/-/Sites-master/default/dw11970091/L1312_SKB_20.jpg?imwidth=360&amp;impolicy=pctp 1x, https://imagena1.lacoste.com/dw/image/v2/AAUP_PRD/on/demandware.static/-/Sites-master/default/dw11970091/L1312_SKB_20.jpg?imwidth=720&amp;impolicy=pctp 2x"/>
+       <!-- -->
+       <source media="(min-width:1191px)" srcset="https://imagena1.lacoste.com/dw/image/v2/AAUP_PRD/on/demandware.static/-/Sites-master/default/dw11970091/L1312_SKB_20.jpg?imwidth=280&amp;impolicy=pctp 1x, https://imagena1.lacoste.com/dw/image/v2/AAUP_PRD/on/demandware.static/-/Sites-master/default/dw11970091/L1312_SKB_20.jpg?imwidth=580&amp;impolicy=pctp 2x"/>
+       <!-- -->
+       <source media="(min-width:768px)" srcset="https://imagena1.lacoste.com/dw/image/v2/AAUP_PRD/on/demandware.static/-/Sites-master/default/dw11970091/L1312_SKB_20.jpg?imwidth=340&amp;impolicy=pctp 1x, https://imagena1.lacoste.com/dw/image/v2/AAUP_PRD/on/demandware.static/-/Sites-master/default/dw11970091/L1312_SKB_20.jpg?imwidth=680&amp;impolicy=pctp 2x"/>
+       <!-- -->
+       <source media="(min-width:375px)" srcset="https://imagena1.lacoste.com/dw/image/v2/AAUP_PRD/on/demandware.static/-/Sites-master/default/dw11970091/L1312_SKB_20.jpg?imwidth=160&amp;impolicy=pctp 1x, https://imagena1.lacoste.com/dw/image/v2/AAUP_PRD/on/demandware.static/-/Sites-master/default/dw11970091/L1312_SKB_20.jpg?imwidth=340&amp;impolicy=pctp 2x"/>
+       <!-- -->
+       <!-- -->
+       <img alt="" class="js-loading-skeleton js-img l-block img-fill-width l-overlay img-cover" draggable="true" height="auto" lazyload="lazy" src="https://imagena1.lacoste.com/dw/image/v2/AAUP_PRD/on/demandware.static/-/Sites-master/default/dw11970091/L1312_SKB_20.jpg?imwidth=140&amp;impolicy=pctp" width="auto"/>
+      </picture>
+      <!-- -->
+     </div>
+     <!-- -->
+     <!-- -->
+     <div class="js-infinite-slider-slide infinite-slider-slide l-overlay" style="">
+      <!-- -->
+      <picture class="js-img l-block img-fill-width l-overlay img-cover">
+       <!-- -->
+       <source media="(min-width:1920px)" srcset="https://imagena1.lacoste.com/dw/image/v2/AAUP_PRD/on/demandware.static/-/Sites-master/default/dw11970091/L1312_SKB_21.jpg?imwidth=460&amp;impolicy=pctp 1x, https://imagena1.lacoste.com/dw/image/v2/AAUP_PRD/on/demandware.static/-/Sites-master/default/dw11970091/L1312_SKB_21.jpg?imwidth=920&amp;impolicy=pctp 2x"/>
+       <!-- -->
+       <source media="(min-width:1501px)" srcset="https://imagena1.lacoste.com/dw/image/v2/AAUP_PRD/on/demandware.static/-/Sites-master/default/dw11970091/L1312_SKB_21.jpg?imwidth=360&amp;impolicy=pctp 1x, https://imagena1.lacoste.com/dw/image/v2/AAUP_PRD/on/demandware.static/-/Sites-master/default/dw11970091/L1312_SKB_21.jpg?imwidth=720&amp;impolicy=pctp 2x"/>
+       <!-- -->
+       <source media="(min-width:1191px)" srcset="https://imagena1.lacoste.com/dw/image/v2/AAUP_PRD/on/demandware.static/-/Sites-master/default/dw11970091/L1312_SKB_21.jpg?imwidth=280&amp;impolicy=pctp 1x, https://imagena1.lacoste.com/dw/image/v2/AAUP_PRD/on/demandware.static/-/Sites-master/default/dw11970091/L1312_SKB_21.jpg?imwidth=580&amp;impolicy=pctp 2x"/>
+       <!-- -->
+       <source media="(min-width:768px)" srcset="https://imagena1.lacoste.com/dw/image/v2/AAUP_PRD/on/demandware.static/-/Sites-master/default/dw11970091/L1312_SKB_21.jpg?imwidth=340&amp;impolicy=pctp 1x, https://imagena1.lacoste.com/dw/image/v2/AAUP_PRD/on/demandware.static/-/Sites-master/default/dw11970091/L1312_SKB_21.jpg?imwidth=680&amp;impolicy=pctp 2x"/>
+       <!-- -->
+       <source media="(min-width:375px)" srcset="https://imagena1.lacoste.com/dw/image/v2/AAUP_PRD/on/demandware.static/-/Sites-master/default/dw11970091/L1312_SKB_21.jpg?imwidth=160&amp;impolicy=pctp 1x, https://imagena1.lacoste.com/dw/image/v2/AAUP_PRD/on/demandware.static/-/Sites-master/default/dw11970091/L1312_SKB_21.jpg?imwidth=340&amp;impolicy=pctp 2x"/>
+       <!-- -->
+       <!-- -->
+       <img alt="" class="js-loading-skeleton js-img l-block img-fill-width l-overlay img-cover" draggable="true" height="auto" lazyload="lazy" src="https://imagena1.lacoste.com/dw/image/v2/AAUP_PRD/on/demandware.static/-/Sites-master/default/dw11970091/L1312_SKB_21.jpg?imwidth=140&amp;impolicy=pctp" width="auto"/>
+      </picture>
+      <!-- -->
+     </div>
+     <!-- -->
+    </div>
+    <button class="infinite-slider-nav infinite-slider-prev l-absolute text-primary no-mob no-tab bg-white">
+     <svg aria-hidden="true" class="icon-svg icon-thick small-icon" role="presentation">
+      <use xlink:href="/on/demandware.static/Sites-FlagShipCA-Site/-/fr_CA/v1765095524880/img/svg//non-critical.svg#icon-chevron-left" xmlns:xlink="http://www.w3.org/1999/xlink">
+      </use>
+     </svg>
+     <!-- -->
+    </button>
+    <button class="infinite-slider-nav infinite-slider-next l-absolute text-primary no-mob no-tab bg-white">
+     <svg aria-hidden="true" class="icon-svg icon-thick small-icon" role="presentation">
+      <use xlink:href="/on/demandware.static/Sites-FlagShipCA-Site/-/fr_CA/v1765095524880/img/svg//non-critical.svg#icon-chevron-right" xmlns:xlink="http://www.w3.org/1999/xlink">
+      </use>
+     </svg>
+     <!-- -->
+    </button>
+    <div class="infinite-slider-indicators l-absolute l-fill-width bg-grey-ultralight opacity0">
+     <div class="infinite-slider-indicator l-fill-height bg-primary" style="width: 75.75px; transform: translateX(0px)">
+     </div>
+    </div>
+    <!-- -->
+   </div>
+   <!-- Color Swatch Image Overlay -->
+   <div class="js-product-tile-swatch-img product-tile-image-hover l-overlay pointer-none">
+   </div>
+   <!-- Hover Image -->
+  </a>
+  <!-- Wishlist -->
+  <button aria-label="product.wishlist.add" aria-selected="false" class="js-flip-opacity js-wishlist-add-item btn-cta btn--icon btn--square btn--xsmall btn--no-border btn--transparent active-icon-only icon-love pointer-auto above l-absolute l-corner" data-add-url="/on/demandware.store/Sites-FlagShipCA-Site/fr_CA/Wishlist-AddProduct?pid=199103990650" data-id="L1312-52-SKB" data-remove-url="/on/demandware.store/Sites-FlagShipCA-Site/fr_CA/Wishlist-RemoveProduct?pid=199103990650" tabindex="0">
+   <svg class="icon-svg medium-icon" role="presentation">
+    <use xlink:href="/on/demandware.static/Sites-FlagShipCA-Site/-/fr_CA/v1765095524880/img/svg/critical.svg#icon-love" xmlns:xlink="http://www.w3.org/1999/xlink">
+    </use>
+   </svg>
+  </button>
+  <!-- Quick View -->
+  <button aria-label="Aperçu rapide" class="js-flip-opacity js-quick-pdp-eye btn-cta btn--primary btn--icon btn--square btn--xsmall themed-cta--no-border pointer-auto above l-absolute l-corner-bottom-right product-tile-wishlist-only-hidden" data-context="quickview::icon" data-quick-view-init="id-101" data-url="/on/demandware.store/Sites-FlagShipCA-Site/fr_CA/Product-PartialsData?pid=L1312-52&amp;color=SKB&amp;full=true" tabindex="0">
+   <svg class="icon-svg large-icon" role="presentation">
+    <use xlink:href="/on/demandware.static/Sites-FlagShipCA-Site/-/fr_CA/v1765095524880/img/svg/non-critical.svg#icon-eye" xmlns:xlink="http://www.w3.org/1999/xlink">
+    </use>
+   </svg>
+  </button>
+  <!-- Discount Flag -->
+ </div>
+ <!-- Product Information -->
+ <div class="js-flip-opacity js-product-tile-content product-tile-content product-tile-wishlist-only-hidden flex flex--col flex--grow l-gap above pointer-none l-relative l-padding-around l-padding--smaller">
+  <div class="flex flex--align-start flex--col l-gap--small">
+   <!-- Product Pricing -->
+   <div class="flex--align-center grid font-small">
+    <div aria-hidden="true" class="text-primary font-xsmall fw-bold themed-sales-price sales-price l-hmargin--xsmall">
+     <span class="nowrap">
+      C$ 100.99
+     </span>
+    </div>
+    <span class="visually-hidden">
+     Prix après réduction : C$ 100.99
+    </span>
+    <del aria-hidden="true" class="strikethrough text-grey-ultra-dark font-xsmall themed-lighter-text standard-price l-hmargin--xsmall">
+     <span class="nowrap">
+      C$ 145.00
+     </span>
+    </del>
+    <span class="visually-hidden">
+     Prix original avant réduction : C$ 145.00
+    </span>
+    <div aria-label="- 30%" class="item-flag font-xsmall l-hmargin--xsmall product-tile-wishlist-only-hidden bg-white text-primary" style="color: white; background-color: #008A20;" title="- 30%">
+     <span class="font-xxsmall upper-case nowrap">
+      - 30%
+     </span>
+    </div>
+   </div>
+   <!-- Product Title -->
+   <h2 class="js-product-tile-title themed-text tile-link font-small font-m-small">
+    <a class="js-product-tile-link" href="https://www.lacoste.com/ca/fr/lacoste/homme/vetements/polos/L1312-52.html?color=SKB" tabindex="-1">
+     Polo L.12.12 coton à manches longues
+    </a>
+   </h2>
+  </div>
+  <!-- Color Options -->
+  <!-- Color Swatches -->
+  <div class="js-flip-opacity js-product-tile-swatch-wrapper flex flex--align-center font-small l-gap--small above l-relative tile-swatches-disabled--hidden l-outside-left">
+   <ul class="swatches-container inline-list">
+    <li>
+     <a class="js-product-tile-swatch js-quick-pdp-eye swatch-wrapper swatch--small is-active product-tile-wishlist-only-hidden pointer-auto" data-context="quickview::color::SKB" data-image="null" data-no-redirect="true" data-quick-view-init="id-102" data-url="/on/demandware.store/Sites-FlagShipCA-Site/fr_CA/Product-PartialsData?pid=L1312-52&amp;color=SKB&amp;full=true" href="https://www.lacoste.com/ca/fr/lacoste/homme/vetements/polos/L1312-52.html?color=SKB" rel="nofollow" title="Marron - SKB - Couleur sélectionnée">
+      <div class="js-loading-skeleton">
+       <picture class="pict swatch flex l-fill">
+        <img alt="Marron" height="100%" loading="lazy" src="//imagena1.lacoste.com/dw/image/v2/AAUP_PRD/on/demandware.static/-/Sites-master/default/dw31f7715c/swatch_L1312_SKB_24.jpg?imwidth=16&amp;impolicy=swatch" width="100%"/>
+       </picture>
+      </div>
+     </a>
+    </li>
+    <li>
+     <a class="js-product-tile-swatch js-quick-pdp-eye swatch-wrapper swatch--small product-tile-wishlist-only-hidden pointer-auto" data-context="quickview::color::001" data-image="//imagena1.lacoste.com/dw/image/v2/AAUP_PRD/on/demandware.static/-/Sites-master/default/dw9bd91e28/L1312_001_20.jpg?imwidth=457&amp;impolicy=pctp" data-no-redirect="true" data-quick-view-init="id-103" data-url="/on/demandware.store/Sites-FlagShipCA-Site/fr_CA/Product-PartialsData?pid=L1312-52&amp;color=001&amp;full=true" href="https://www.lacoste.com/ca/fr/lacoste/homme/vetements/polos/L1312-52.html?color=001" rel="nofollow" title="Blanc - 001">
+      <div class="js-loading-skeleton">
+       <picture class="pict swatch flex l-fill">
+        <img alt="Blanc" height="100%" loading="lazy" src="//imagena1.lacoste.com/dw/image/v2/AAUP_PRD/on/demandware.static/-/Sites-master/default/dw18144452/swatch_L1312_001_24.jpg?imwidth=16&amp;impolicy=swatch" width="100%"/>
+       </picture>
+      </div>
+     </a>
+    </li>
+    <li>
+     <a class="js-product-tile-swatch js-quick-pdp-eye swatch-wrapper swatch--small product-tile-wishlist-only-hidden pointer-auto" data-context="quickview::color::031" data-image="//imagena1.lacoste.com/dw/image/v2/AAUP_PRD/on/demandware.static/-/Sites-master/default/dw8a5d9363/L1312_031_20.jpg?imwidth=457&amp;impolicy=pctp" data-no-redirect="true" data-quick-view-init="id-104" data-url="/on/demandware.store/Sites-FlagShipCA-Site/fr_CA/Product-PartialsData?pid=L1312-52&amp;color=031&amp;full=true" href="https://www.lacoste.com/ca/fr/lacoste/homme/vetements/polos/L1312-52.html?color=031" rel="nofollow" title="Noir - 031">
+      <div class="js-loading-skeleton">
+       <picture class="pict swatch flex l-fill">
+        <img alt="Noir" height="100%" loading="lazy" src="//imagena1.lacoste.com/dw/image/v2/AAUP_PRD/on/demandware.static/-/Sites-master/default/dw6b0a86c7/swatch_L1312_031_24.jpg?imwidth=16&amp;impolicy=swatch" width="100%"/>
+       </picture>
+      </div>
+     </a>
+    </li>
+    <li>
+     <a class="js-product-tile-swatch js-quick-pdp-eye swatch-wrapper swatch--small product-tile-wishlist-only-hidden pointer-auto" data-context="quickview::color::166" data-image="//imagena1.lacoste.com/dw/image/v2/AAUP_PRD/on/demandware.static/-/Sites-master/default/dw0507c32e/L1312_166_20.jpg?imwidth=457&amp;impolicy=pctp" data-no-redirect="true" data-quick-view-init="id-105" data-url="/on/demandware.store/Sites-FlagShipCA-Site/fr_CA/Product-PartialsData?pid=L1312-52&amp;color=166&amp;full=true" href="https://www.lacoste.com/ca/fr/lacoste/homme/vetements/polos/L1312-52.html?color=166" rel="nofollow" title="Bleu Marine - 166">
+      <div class="js-loading-skeleton">
+       <picture class="pict swatch flex l-fill">
+        <img alt="Bleu Marine" height="100%" loading="lazy" src="//imagena1.lacoste.com/dw/image/v2/AAUP_PRD/on/demandware.static/-/Sites-master/default/dwc674a4d3/swatch_L1312_166_24.jpg?imwidth=16&amp;impolicy=swatch" width="100%"/>
+       </picture>
+      </div>
+     </a>
+    </li>
+    <li>
+     <a class="js-product-tile-swatch js-quick-pdp-eye swatch-wrapper swatch--small product-tile-wishlist-only-hidden pointer-auto" data-context="quickview::color::F9F" data-image="//imagena1.lacoste.com/dw/image/v2/AAUP_PRD/on/demandware.static/-/Sites-master/default/dw8acb397c/L1312_F9F_20.jpg?imwidth=457&amp;impolicy=pctp" data-no-redirect="true" data-quick-view-init="id-106" data-url="/on/demandware.store/Sites-FlagShipCA-Site/fr_CA/Product-PartialsData?pid=L1312-52&amp;color=F9F&amp;full=true" href="https://www.lacoste.com/ca/fr/lacoste/homme/vetements/polos/L1312-52.html?color=F9F" rel="nofollow" title="Bleu Marine - F9F">
+      <div class="js-loading-skeleton">
+       <picture class="pict swatch flex l-fill">
+        <img alt="Bleu Marine" height="100%" loading="lazy" src="//imagena1.lacoste.com/dw/image/v2/AAUP_PRD/on/demandware.static/-/Sites-master/default/dwbf8d0778/swatch_L1312_F9F_24.jpg?imwidth=16&amp;impolicy=swatch" width="100%"/>
+       </picture>
+      </div>
+     </a>
+    </li>
+   </ul>
+   <!-- More Colors Link -->
+   <button class="js-quick-pdp-eye themed-lighter-text text-grey-ultra-dark simple-link l-no-padding-bottom font-xsmall pointer-auto" data-context="quickview::color" data-quick-view-init="id-107" data-scroll-to=".js-color-panel-scroll-stop" data-url="/on/demandware.store/Sites-FlagShipCA-Site/fr_CA/Product-PartialsData?pid=L1312-52&amp;color=SKB&amp;full=true">
+    + 7
+   </button>
+  </div>
+  <!-- More Colors Text -->
+  <button class="js-product-tile-nb-colors tile-swatches-enabled--hidden themed-lighter-text flex font-small l-vmargin--small js-quick-pdp-eye l-relative above text-grey-ultra-dark pointer-auto" data-context="quickview::color" data-quick-view-init="id-108" data-scroll-to=".js-color-panel-scroll-stop" data-url="/on/demandware.store/Sites-FlagShipCA-Site/fr_CA/Product-PartialsData?pid=L1312-52&amp;color=SKB&amp;full=true" tabindex="-1">
+   + 11 couleurs
+  </button>
+  <!-- Current Color Display -->
+  <div class="js-product-tile-color flex flex--align-center font-small is-hidden">
+   <div class="l-hmargin--xsmall js-loading-skeleton image-skeleton">
+    <picture class="pict rounded">
+     <img alt="Marron" class="rounded" height="7" loading="lazy" src="//imagena1.lacoste.com/dw/image/v2/AAUP_PRD/on/demandware.static/-/Sites-master/default/dw31f7715c/swatch_L1312_SKB_24.jpg" width="7"/>
+    </picture>
+   </div>
+   <span>
+    Marron • SKB
+   </span>
+  </div>
+  <!-- Product Flags Section -->
+ </div>
+</div>
+
+Saved 32 products to products.xlsx
